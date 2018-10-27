@@ -1,5 +1,18 @@
 In this quick article, we will discuss how to use @Since annotation to support multiple versions of the same object. GSON introduced the @Since annotation to support multiple versions of the same object. We can use this annotation on Classes and Fields. In order to enable this feature, we need to register a version number to use when serializing/deserializing. If no version number is set on the Gson instance, all the fields will be serialized/deserialized regardless of the version. Gson Versioning basically allows you to hide or add fields of your classes to support multiple versions.
 
+## GSON Maven Dependency
+To use Gson with Maven2/3, you can use the Gson version available in Maven Central by adding the following dependency:
+```xml
+<dependencies>
+    <!--  Gson: Java to Json conversion -->
+    <dependency>
+      <groupId>com.google.code.gson</groupId>
+      <artifactId>gson</artifactId>
+      <version>2.8.5</version>
+      <scope>compile</scope>
+    </dependency>
+</dependencies>
+```
 ## Gson Versioning Support Example
 The @Since annotation is used to annotate your classes or fields with a version number. This annotation takes a double as argument indicating the version number from when this field is available.
 ```java
