@@ -26,7 +26,7 @@ class Employee {
     }
 }
 ```
-Now, let's write a code to serialize a collection of employee:
+Now, let's write a code to serialize a collection of employee objects:
 ```java
 Gson gson = new Gson();
 // Serialization of collection of employees
@@ -39,7 +39,7 @@ Collection<Employee> employees = Arrays.asList(new Employee("firstName1", "lastN
 String empJson = gson.toJson(employees); 
 System.out.println(empJson);
 ```
-## Deserialize Collection of Employee
+## Deserialize Collection of Employees
 ```java
 // De-serialization of employee json to Collection of employee Java objects
 String employeeJson = "[\r\n" + 
@@ -68,8 +68,8 @@ Type type = new TypeToken<Collection<Employee>>() {}.getType();
 Collection<Employee> collectionOfEmp = gson.fromJson(employeeJson, type);
 System.out.println(collectionOfEmp);
 ```
-Let's see one more example, seriliaze and deseriliaze collection of interger
-## Serialize and Deserialize Collections of Interger
+Let's see one more example, seriliaze and deseriliaze collection of Integer
+## Serialize and Deserialize Collections of Integer
 ```java
 Gson gson = new GsonBuilder().setPrettyPrinting().create();
 Collection<Integer> ints = Arrays.asList(1, 2, 3, 4, 5);
