@@ -1,5 +1,19 @@
 In this quick article, we show you how to serialize and deserialize an array or a multidimensional array to and from its JSON representation.
 
+## Gson Maven Dependency
+To use Gson with Maven2/3, you can use the Gson version available in Maven Central by adding the following dependency:
+```xml
+<dependencies>
+    <!--  Gson: Java to Json conversion -->
+    <dependency>
+      <groupId>com.google.code.gson</groupId>
+      <artifactId>gson</artifactId>
+      <version>2.8.5</version>
+      <scope>compile</scope>
+    </dependency>
+</dependencies>
+```
+
 ## Serializing and Deserializing Integer Array
 This example serializes and deserializes an Integer Array to and from JSON representation.
 ```java
