@@ -113,6 +113,11 @@ import java.util.Set;
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
 
+/**
+ * 
+ * @author Ramesh Fadatare
+ *
+ */
 public class GSONComplexObjectExample {
     public static void main(String[] args) {
         serializeStudentObject();
@@ -176,6 +181,11 @@ import java.util.Set;
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
 
+/**
+ * 
+ * @author Ramesh Fadatare
+ *
+ */
 public class GSONComplexObjectExample {
     public static void main(String[] args) {
         serializeStudentObject();
