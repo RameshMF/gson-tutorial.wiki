@@ -1,6 +1,6 @@
 In this quick article, we will use GSON to serialize and Deserialize collections. In this example, we serialize a collection of Integer and Employee objects into JSON representation and using the TypeToken to deserialize the collection of Integers into the arbitrary Java Object.
 
-## Gson maven dependency
+## Gson Maven Dependency
 To use Gson with Maven2/3, you can use the Gson version available in Maven Central by adding the following dependency:
 ```xml
 <dependencies>
