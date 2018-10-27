@@ -173,15 +173,38 @@ Output:
 ]
 [Lnet.javaguides.gson.User;@7aec35a
 ```
-## Multi Dimensional Array
+## Serializing and Deserializing Multi Dimensional Array
 This examples demonstrates how to serialize and deserialize a multi dimensional array to and from JSON representation.
 ```java
-Gson gson = new GsonBuilder().create();
-int[][] multiIntArray = new int[][]{{1, 2, 3}, {4, 5, 6}};
+package net.javaguides.gson;
 
-// serialization
-gson.toJson(multiIntArray);     // => [[1,2,3],[4,5,6]]
+import com.google.gson.Gson;
+import com.google.gson.GsonBuilder;
 
-// deserialization
-int[][] intArray2 = gson.fromJson("[[1,2,3],[4,5,6]]", int[][].class);
+public class GSONArrayExamples {
+    public static void main(String[] args) {
+        multiDimensionalArray();
+    }
+
+    private static void multiDimensionalArray() {
+        Gson gson = new GsonBuilder().create();
+        int[][] multiIntArray = new int[][] {
+            {
+                1,
+                2,
+                3
+            }, {
+                4,
+                5,
+                6
+            }
+        };
+
+        // serialization
+        gson.toJson(multiIntArray); // => [[1,2,3],[4,5,6]]
+
+        // deserialization
+        int[][] intArray2 = gson.fromJson("[[1,2,3],[4,5,6]]", int[][].class);
+    }
+}
 ```
