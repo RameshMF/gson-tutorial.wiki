@@ -15,7 +15,7 @@ To use Gson with Maven2/3, you can use the Gson version available in Maven Centr
     </dependency>
 </dependencies>
 ```
-## Student PJO Class - Object to be Serialized
+## Student POJO Class - Object to be Serialized
 Let's create a Student class which has one to many relatationship with Phone class. Let's create both Student and Phone class and we will seriliaze it to JSON representation using GSON.
 ```java
 class Student {
