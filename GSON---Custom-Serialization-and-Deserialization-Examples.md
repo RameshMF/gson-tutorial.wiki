@@ -82,7 +82,7 @@ class LocalDateSerializer implements JsonSerializer < LocalDate > {
 ```
 Note that we are formatting default local date "2018-10-26" to "27-Oct-2018".
 
-## 2. LocalDateTimeSerializer
+## 2. Custom GSON LocalDateTimeSerializer
 ```java
 class LocalDateTimeSerializer implements JsonSerializer < LocalDateTime > {
     private static final DateTimeFormatter formatter = DateTimeFormatter.ofPattern("d::MMM::uuuu HH::mm::ss");
@@ -94,7 +94,7 @@ class LocalDateTimeSerializer implements JsonSerializer < LocalDateTime > {
 }
 ```
 Note that we are formatting default local date "2018-10-26T11:09:05" to "27::Oct::2018 14::35::13".
-## 3. LocalDateDeserializer
+## 3. Custom GSON LocalDateDeserializer
 ```java
 class LocalDateDeserializer implements JsonDeserializer < LocalDate > {
     @Override
@@ -105,7 +105,7 @@ class LocalDateDeserializer implements JsonDeserializer < LocalDate > {
     }
 }
 ```
-## 4. LocalDateTimeDeserializer
+## 4. Custom GSON LocalDateTimeDeserializer
 ```java
 class LocalDateTimeDeserializer implements JsonDeserializer < LocalDateTime > {
     @Override
@@ -129,7 +129,7 @@ gsonBuilder.registerTypeAdapter(LocalDateTime.class, new LocalDateTimeDeserializ
 
 Gson gson = gsonBuilder.setPrettyPrinting().create();
 ```
-## Gson Custom Serialization and Deserialization Examples
+## GSON Custom Serialization and Deserialization Examples
 Let's write an complete example to demonstrates the usage of GSON custom serializers and deserializers.
 ```java
 package net.javaguides.gson;
