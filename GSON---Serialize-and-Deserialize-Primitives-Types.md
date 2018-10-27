@@ -1,5 +1,6 @@
 In this quick article, we will discuss how to use GSON to serialize or deserialize any primitive type into JSON representation.
 
+## GSON Maven Dependency
 To use Gson with Maven2/3, you can use the Gson version available in Maven Central by adding the following dependency:
 ```xml
 <dependencies>
